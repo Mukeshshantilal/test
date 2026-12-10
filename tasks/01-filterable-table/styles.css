@@ -1,0 +1,132 @@
+.user-table {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+}
+
+.user-table__header h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  letter-spacing: -0.03em;
+}
+
+.user-table__header p {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+}
+
+.user-table__controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem 1.25rem;
+  align-items: center;
+  margin: 1.35rem 0 1rem;
+}
+
+.user-table__search {
+  flex: 1 1 220px;
+}
+
+.user-table__search input {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+
+.user-table__search input:focus {
+  outline: 2px solid color-mix(in srgb, var(--accent) 45%, white);
+  border-color: var(--accent);
+}
+
+.user-table__active {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--ink);
+  cursor: pointer;
+  user-select: none;
+}
+
+.user-table__scroll {
+  overflow-x: auto;
+}
+
+.user-table table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 560px;
+}
+
+.user-table th,
+.user-table td {
+  text-align: left;
+  padding: 0.85rem 0.75rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.user-table th {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.user-table th button {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  text-transform: inherit;
+  letter-spacing: inherit;
+  padding: 0;
+  cursor: pointer;
+}
+
+.user-table th button:hover {
+  color: var(--accent);
+}
+
+.user-table tbody tr:hover {
+  background: rgba(15, 118, 110, 0.04);
+}
+
+.user-table__empty {
+  text-align: center;
+  color: var(--muted);
+  padding: 2rem 0.75rem;
+}
+
+.status {
+  display: inline-block;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.status--active {
+  color: var(--accent);
+}
+
+.status--inactive {
+  color: var(--inactive);
+}
+
+.highlight {
+  background: var(--highlight);
+  color: inherit;
+  border-radius: 3px;
+  padding: 0 0.1em;
+}
+
+@media (max-width: 640px) {
+  .user-table {
+    padding: 1rem;
+  }
+}

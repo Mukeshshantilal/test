@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { users } from './data'
 import type { SortColumn, SortDirection, User } from './types'
+import './styles.css'
 
 function readUrlState() {
   const params = new URLSearchParams(window.location.search)

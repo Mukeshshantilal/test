@@ -1,0 +1,150 @@
+.shop__header h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  letter-spacing: -0.03em;
+}
+
+.shop__header p {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+}
+
+.shop__layout {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.shop__products,
+.shop__cart {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  padding: 1.25rem;
+}
+
+.shop__products h2,
+.shop__cart h2 {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+}
+
+.product-list,
+.cart-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.product-list__item,
+.cart-list__item {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.product-list__item:last-child,
+.cart-list__item:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.product-list__name,
+.cart-list__name {
+  margin: 0;
+  font-weight: 600;
+}
+
+.product-list__price,
+.cart-list__line {
+  margin: 0.2rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.product-list__item button,
+.cart-list__actions button {
+  appearance: none;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fff;
+  border-radius: 10px;
+  padding: 0.45rem 0.85rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cart-list__actions button {
+  background: transparent;
+  color: var(--accent);
+}
+
+.product-list__item button:hover,
+.cart-list__actions button:hover {
+  filter: brightness(0.95);
+}
+
+.shop__cart-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.shop__cart-top h2 {
+  margin: 0;
+}
+
+.linkish {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0;
+}
+
+.shop__empty {
+  margin: 0;
+  color: var(--muted);
+}
+
+.cart-list__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.cart-list__actions input {
+  width: 4rem;
+  padding: 0.4rem 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font: inherit;
+}
+
+.shop__total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  font-size: 1.05rem;
+}
+
+@media (max-width: 800px) {
+  .shop__layout {
+    grid-template-columns: 1fr;
+  }
+}

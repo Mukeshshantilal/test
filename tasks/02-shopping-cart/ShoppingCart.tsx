@@ -8,6 +8,7 @@ import {
   updateQty,
 } from './store/cartSlice'
 import { useAppDispatch, useAppSelector } from './store/hooks'
+import './styles.css'
 
 function formatMoney(value: number): string {
   return new Intl.NumberFormat('en-US', {

@@ -1,0 +1,10 @@
+{
+  "name": "task-08-kafka-pipeline",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kafka order pipeline design + kafkajs skeletons (no broker required to read)",
+  "dependencies": {
+    "kafkajs": "^2.2.4"
+  }
+}
